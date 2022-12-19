@@ -1,1 +1,5 @@
-Welcome to the NewSpectrum-Home wiki!
+# The New Spectrum Wiki
+
+[ Intro Body ]
+
+sectbr
